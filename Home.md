@@ -5,6 +5,9 @@ Feature:
 1. Unlimited voting type
 2. unlimited voters
 3. Using single identification number (can be use secret conversion or id or empty)
+4. Support import/export/upload for regional to centralize
+5. For more secure please use vpn with public key on each region
+
 
 Screenshot:
 https://www.4shared.com/photo/zAad-SAGfi/screenshot2_3.html
