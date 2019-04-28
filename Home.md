@@ -8,6 +8,7 @@ Feature:
 4. Support import/export/upload for regional to centralize
 5. For more secure please use vpn with public key on each region
 6. Manageable Voters information (total region,total of gender, age etc) can be stored/view (support) based on voters id
+7. Submit photo support
 
 Screenshot:
 https://www.4shared.com/photo/zAad-SAGfi/screenshot2_3.html
