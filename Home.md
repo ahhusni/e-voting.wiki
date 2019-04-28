@@ -13,3 +13,5 @@ Feature:
 Screenshot:
 https://www.4shared.com/photo/zAad-SAGfi/screenshot2_3.html
 https://www.4shared.com/photo/C5HMOKZAfi/screenshot_IMG_20190420_204434.html
+https://www.4shared.com/photo/fwg-Be5wfi/queryv_-_Copy.html (identification entry with photo submit)
+
